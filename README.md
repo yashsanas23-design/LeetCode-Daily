@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/yashsanas23-design/LeetCode-Daily/tree/master/1927-sum-game) |
 | [2409-count-days-spent-together](https://github.com/yashsanas23-design/LeetCode-Daily/tree/master/2409-count-days-spent-together) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/yashsanas23-design/LeetCode-Daily/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/yashsanas23-design/LeetCode-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/yashsanas23-design/LeetCode-Daily/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Stack
 |  |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/yashsanas23-design/LeetCode-Daily/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/yashsanas23-design/LeetCode-Daily/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/yashsanas23-design/LeetCode-Daily/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/yashsanas23-design/LeetCode-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -292,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/yashsanas23-design/LeetCode-Daily/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/yashsanas23-design/LeetCode-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Doubly-Linked List
 |  |
 | ------- |
